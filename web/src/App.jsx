@@ -1,13 +1,13 @@
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
-import { AuthProvider } from './context/AuthContext';
-import ProtectedRoute from './components/ProtectedRoute';
-import Navbar from './components/Navbar';
-import LoginPage from './pages/LoginPage';
-import { RegisterPage } from './pages/RegisterPage';
-import DashboardPage from './pages/DashboardPage';
-import EventDetailPage from './pages/EventDetailPage';
-import ProfilePage from './pages/ProfilePage';
-import OrganizerPage from './pages/OrganizerPage';
+import { AuthProvider } from './shared/context/AuthContext';
+import ProtectedRoute from './shared/components/ProtectedRoute';
+import Navbar from './shared/components/Navbar';
+import LoginPage from './features/auth/pages/LoginPage';
+import RegisterPage from './features/auth/pages/RegisterPage';
+import DashboardPage from './features/events/pages/DashboardPage';
+import EventDetailPage from './features/events/pages/EventDetailPage';
+import ProfilePage from './features/profile/pages/ProfilePage';
+import OrganizerPage from './features/organizer/pages/OrganizerPage';
 import './index.css';
 
 function WithNav({ children }) {

@@ -16,16 +16,16 @@
         android:usesCleartextTraffic="true">
 
         <activity
-            android:name=".ProfileActivity"
+            android:name=".features.profile.ProfileActivity"
             android:exported="false" />
         <activity
-            android:name=".DashboardActivity"
+            android:name=".features.events.DashboardActivity"
             android:exported="false" />
         <activity
-            android:name=".RegisterActivity"
+            android:name=".features.auth.RegisterActivity"
             android:exported="false" />
         <activity
-            android:name=".LoginActivity"
+            android:name=".features.auth.LoginActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
